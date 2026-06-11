@@ -67,6 +67,7 @@ exports.updateAdditionChr = async (id, data) => {
 exports.deleteAdditionChr = async (id) => {
 
     try {       
+          
         const sql = `CALL delete_addition_chr(?)`;
 
         const [result] = await db.query(sql, [id]);
